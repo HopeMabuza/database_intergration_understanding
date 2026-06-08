@@ -1,0 +1,41 @@
+{
+  "name": "blockchain-db-integration",
+  "version": "1.0.0",
+  "description": "Learn to store, query, and index blockchain data using SQL, Prisma, MongoDB, and Knex",
+  "main": "index.js",
+  "scripts": {
+    "lesson:01": "jest lessons/01-sql-basics --runInBand",
+    "lesson:02": "jest lessons/02-prisma-schema --runInBand",
+    "lesson:03": "jest lessons/03-mongodb-documents --runInBand",
+    "lesson:04": "jest lessons/04-block-and-tx-storage --runInBand",
+    "lesson:05": "jest lessons/05-erc20-transfer-logs --runInBand",
+    "lesson:06": "jest lessons/06-nft-ownership-indexing --runInBand",
+    "lesson:07": "jest lessons/07-defi-swaps-and-pools --runInBand",
+    "lesson:08": "jest lessons/08-wallet-portfolio-queries --runInBand",
+    "lesson:09": "jest lessons/09-multichain-schema-design --runInBand",
+    "lesson:10": "jest lessons/10-onchain-offchain-sync --runInBand",
+    "lesson:11": "jest lessons/11-reorg-handling --runInBand",
+    "lesson:12": "jest lessons/12-full-indexer --runInBand",
+    "test": "jest --runInBand"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.3",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.11.1",
+    "knex": "^3.1.0",
+    "mongodb": "^6.5.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@prisma/client": "^5.11.0",
+    "jest": "^29.7.0",
+    "mongodb-memory-server": "^9.1.6",
+    "prisma": "^5.11.0",
+    "supertest": "^7.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "setupFilesAfterFramework": [],
+    "testTimeout": 30000
+  }
+}
